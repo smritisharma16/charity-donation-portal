@@ -1,0 +1,51 @@
+# Database configuration (local development credentials)
+config/database.php
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.example
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Debug output
+debug/
+debug.log
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+
+# Cache directories
+cache/
+/vendor/
+node_modules/
+
+# Future uploaded user files (not yet implemented)
+# assets/uploads/
+
+# Backup and archive files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Composer
+composer.lock
