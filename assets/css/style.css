@@ -452,6 +452,11 @@ footer p {
     font-weight: 600;
 }
 
+.admin-table td {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
 .admin-table tr:last-child td {
     border-bottom: none;
 }
@@ -535,5 +540,144 @@ footer p {
         width: 100%;
         justify-content: center;
         margin: 0.5rem 0;
+    }
+}
+
+/* Cookie Consent Banner */
+.cookie-consent {
+    position: fixed;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    max-width: 480px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    border-left: 4px solid var(--forest-green);
+    padding: 1.25rem;
+    z-index: 1000;
+    animation: slideUp 0.3s ease-out;
+    width: calc(100% - 2rem);
+    box-sizing: border-box;
+}
+
+.cookie-consent-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.cookie-consent-content p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--charcoal);
+    line-height: 1.5;
+}
+
+.cookie-consent-content a {
+    color: var(--warm-orange);
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.cookie-consent-content a:hover {
+    color: var(--forest-green);
+}
+
+.cookie-consent-buttons {
+    display: flex;
+    gap: 0.75rem;
+    width: 100%;
+    justify-content: flex-end;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .cookie-consent {
+        left: 0.5rem;
+        right: 0.5rem;
+        bottom: 0.5rem;
+        padding: 1rem;
+        width: calc(100% - 1rem);
+        max-width: none;
+    }
+
+    .cookie-consent-buttons {
+        flex-direction: column-reverse;
+    }
+
+    .cookie-consent-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* Admin table improvements for mobile */
+@media (max-width: 768px) {
+    .admin-table th,
+    .admin-table td {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    .admin-table td {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        max-width: 200px;
+    }
+
+    .causes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        padding: 0.6rem 0.85rem;
+        font-size: 1rem; /* Prevents zoom on iOS */
+    }
+
+    .btn {
+        padding: 0.7rem 1.25rem;
+    }
+
+    .btn-sm {
+        padding: 0.45rem 0.85rem;
+        font-size: 0.8rem;
+    }
+
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .section h2 {
+        font-size: 1.5rem;
+    }
+
+    .auth-container {
+        padding: 1.5rem;
+        margin: 0 0.5rem;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        gap: 0.75rem;
     }
 }

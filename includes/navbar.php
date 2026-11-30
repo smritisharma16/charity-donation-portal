@@ -7,7 +7,7 @@ require_once __DIR__ . '/auth.php';
         <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
         <ul class="nav-links">
             <li><a href="/charity_portal/index.php#home">Home</a></li>
-            <li><a href="/charity_portal/index.php#mission">About Us</a></li>
+            <li><a href="/charity_portal/about.php">About Us</a></li>
             <li><a href="/charity_portal/causes.php">Causes</a></li>
             <li>
                 <?php if (is_logged_in()): ?>
@@ -16,7 +16,7 @@ require_once __DIR__ . '/auth.php';
                     <a href="/charity_portal/login.php">Volunteer</a>
                 <?php endif; ?>
             </li>
-            <li><a href="/charity_portal/index.php#contact">Contact Us</a></li>
+            <li><a href="/charity_portal/contact.php">Contact Us</a></li>
             <?php if (is_logged_in()): ?>
                 <li class="user-info">
                     <span class="user-name"><?php echo esc(current_user_name()); ?></span>
